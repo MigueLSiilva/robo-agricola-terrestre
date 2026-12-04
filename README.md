@@ -10,24 +10,13 @@ Mato Grosso é referência nacional na produção de soja, e o setor demanda sol
 Para viabilizar os testes iniciais de locomoção, sensoriamento e coleta de dados com custo reduzido, estamos construindo esta versão em miniatura do zero antes de evoluir para uma plataforma em escala real.
 
 ## 📅 Linha do tempo
-- **Fase 1 – Chassi montado**: estrutura em perfis de alumínio, 4 rodas com pneus de trator e transmissão por corrente. 
-  ![Chassi](docs/imagens/01-chassi-montado.jpg)
-- **Fase 2 – [descreva]** 
-  ![Fase 2](docs/imagens/02-nome-da-fase.jpg)
-- **Fase 3 – Sensores e eletrônica** (a fazer)
-- **Fase 4 – Coleta de dados e testes em campo** (a fazer)
+- **Fase 1 – Chassi montado**: estrutura em perfis de alumínio, 4 rodas com pneus de trator e transmissão por corrente.
+- 
+
 
 ## 🧰 Tecnologias
 - **C**: firmware e leitura dos sensores
 - **Python**: coleta, processamento e análise dos dados
 - **SQL**: armazenamento das leituras
-
-
-## ✅ Próximos passos
-- [ ] Instalar motores e driver de potência
-- [ ] Definir e integrar sensores
-- [ ] Criar o esquema do banco de dados
-- [ ] Primeiro teste de coleta de dados
-
 ## 🔗 Relacionado
 As peças deste robô são fabricadas na [Fresa CNC](https://github.com/[SEU-USUARIO]/cnc-router-fresa).
