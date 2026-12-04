@@ -12,8 +12,12 @@ Para viabilizar os testes iniciais de locomoção, sensoriamento e coleta de dad
 ## 📅 Linha do tempo
 - **Fase 1 – Chassi montado**: estrutura em perfis de alumínio, 4 rodas com pneus de trator e transmissão por corrente.
 - ![Chassi do robô agrícola terrestre](robo/RoboAgriculaTerrestreChassi.jpeg)
--**Fase 2**
-  -Foi pausada, para reduzir o custo da fabricação da estrutura metálica, estamos montando uma fresa CNC do zero.
+-**Fase 2-Recebimento de Componentes e Testes dos Compoenentes**
+  -recebimento de peças individuais, por exemplo : cameras,sensores,circuitos embarcados.
+  -testes dos componentes
+  -**Fase 3-Integração dos componentes via Software**
+  -pausado recesso de natal e ano novo
+  -após,adcionarei o codigo.
 
 ## 🧰 Tecnologias
 - **C**: firmware e leitura dos sensores
