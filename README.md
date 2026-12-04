@@ -11,7 +11,7 @@ Para viabilizar os testes iniciais de locomoção, sensoriamento e coleta de dad
 
 ## 📅 Linha do tempo
 - **Fase 1 – Chassi montado**: estrutura em perfis de alumínio, 4 rodas com pneus de trator e transmissão por corrente.
-- 
+- ![Chassi do robô agrícola terrestre](robo/RoboAgriculaTerrestreChassi.jpeg)
 
 
 ## 🧰 Tecnologias
