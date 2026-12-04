@@ -17,6 +17,8 @@ Para viabilizar os testes iniciais de locomoção, sensoriamento e coleta de dad
   
   -recebimento de peças individuais, por exemplo : cameras,sensores,circuitos embarcados.
   -testes dos componentes
+
+  
   -**Fase 3-Integração dos componentes via Software**
   -pausado recesso de natal e ano novo
   -após,adcionarei o codigo.
